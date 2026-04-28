@@ -1,0 +1,25 @@
+[tool.flet]
+# Le nom qui s'affichera sous l'icône sur ton écran de téléphone
+app_title = "Stock Pro Pro"
+
+# L'identifiant unique de ton app (utilisé par Android pour les mises à jour)
+bundle_id = "com.stockpro.emmanuel"
+
+# Ton nom ou le nom de ton entreprise
+author = "Emmanuel"
+
+# La version de ton application
+version = "1.0.0"
+
+# Indique à Flet où chercher ton icône et tes images
+assets_dir = "assets"
+
+[tool.flet.android]
+# Chemin vers ton image d'icône personnalisée
+icon = "assets/icon.png"
+
+# Couleur de fond au démarrage de l'app (Splash Screen)
+splash_color = "#1e2130"
+
+# Permission pour enregistrer la base de données SQLite sur le téléphone
+permissions = ["WRITE_EXTERNAL_STORAGE", "READ_EXTERNAL_STORAGE"]
